@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Source Healthcare</title>
+  <link rel="stylesheet" href="css/style.css">
+  <header>
+    <img src="images/source_logo-removebg-preview.png" alt="Source Healthcare Logo" class="logo">
+    <link rel="stylesheet" href="style.css">
+    <nav class="navbar">
+      <ul>
+        <li><a href="#our-story">About</a></li>
+        <li><a href="#slideshow-container">Products</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact-info">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+     
+    </ul>
+  </nav>
+  </header>
+
+  <section id="our-story">
+  <div class="container">
+    <h2>Our Story</h2>
+    <p style="margin-bottom: 30px; font-size: 22px;"><strong> At Source Healthcare, Our Quality Is Our pride.</strong></p>
+    <p style="margin-bottom: 30px;">At <strong>Source Healthcare</strong>, we believe that quality is not just a benchmark—it is the foundation of everything we do. As a forward-thinking pharmaceutical company, our commitment lies in developing and delivering safe, effective, and affordable medications that improve the quality of life for patients around the world. With years of experience and a team of dedicated professionals, we have built a reputation for excellence in both innovation and reliability.</p>
+    <p style="margin-bottom: 30px;">Our journey began with a clear vision: to be a trusted source of healthcare solutions that communities can depend on. Every product we manufacture goes through rigorous quality control processes, meeting the highest international standards. From research and development to production and distribution, every stage is driven by our core value — Our Quality, Our Pride. This isn’t just a tagline for us; it’s a promise we live by every single day.</p>
+    <p style="margin-bottom: 30px;">At the heart of our operations is our guiding principle: Our Quality, Our Pride. This is more than just a tagline — it’s a philosophy that drives our people, our processes, and our partnerships. It reflects our unwavering dedication to excellence and our belief that every product we deliver is a reflection of our integrity and commitment.</p>
+    <p style="margin-bottom: 30px;">At <strong>Source Healthcare</strong>, your health is our purpose, and your trust is our greatest achievement</p>
+  </div>
+</section>
+
+
+  <section id="slideshow-container"  class="slideshow-container">
+    <img class="product-slide" src="slide/pepcid.png" alt="Product 1">
+    <img class="product-slide" src="slide/rabesta.png" alt="Product 2">
+    <img class="product-slide" src="slide/sp.png" alt="Product 3">
+    <img class="product-slide" src="slide/p.png" alt="Product 4">
+    <img class="product-slide" src="slide/cloveoil.png" alt="Product 5">
+  </section>
+
+  <section class="download-section">
+    <h2>Download Our Visual Aid</h2>
+    <a href="pdf/Medicine-final.pdf" download class="download-btn"><strong>Download</strong> </a>
+  </section>
+
+  <section id="certifications" class="certifications">
+    <h2>Our Certifications</h2>
+    <div class="cert-grid">
+      <img src="images/iso-Photoroom.png" alt="Certificate 1">
+      <img src="images/fssai-removebg-preview.png" alt="Certificate 2">
+      <img src="images/msme-removebg-preview.png" alt="Certificate 2">
+    </div>
+  </section>
+
+  <footer id="contact-info">
+    <div class="contact-info">
+      <h3>Contact Us</h3>
+      <p><strong>Address:</strong> Ashok Nagar,West Bengal</p>
+      <p><strong>Email:</strong> sourcehealthcare6@gmail.com</p>
+      <p><strong>Phone:</strong> +91 7908436577
+                                 +91 9749909526 </p>
+      <div class="social-media">
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <p class="footer-note">&copy; 2025 Source Healthcare. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Simple image slideshow
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("product-slide");
+
+    function showSlides() {
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 2000); // Change every 2 seconds
+    }
+
+    showSlides();
+  </script>
+</body>
+</html>
